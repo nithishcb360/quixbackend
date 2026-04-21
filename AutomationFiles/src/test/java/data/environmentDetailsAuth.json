@@ -1,0 +1,34 @@
+{ 
+	"qa01" :{ 
+		"baseUrl": "https://qa-api.storyfeed.io/",
+		"auth" : { 
+			"path":"api/v1/demosite/client/auth/login",
+			"userName" :"soumya@gmail.com",
+			"passWord":"Pass@12@",
+			"token_key_name": "access_token",
+			"token_type": "Bearer"
+			}
+	},
+	"qa02" :{ 
+		"baseUrl": "https://sandbox-saas-api.quix360.ai/",
+		"auth" : { 
+			"path":"api/v1/auth/login/",
+			"userName" :"soumya.sunny@cloudberry360.com",
+			"passWord":"6UuXtpVG1I@ZgOibq2ogI",
+			"token_key_name": "auth_token",
+			"token_type": "Token"
+			}		
+	},	
+		
+	"uat" : { 
+		"baseUrl": "https://sandbox-saas-api.quix360.ai/",
+		"auth" : { 
+			"path":"api/v1/auth/login/",
+			"userName" :"soumya.sunny@cloudberry360.com",
+			"passWord":"6UuXtpVG1I@ZgOibq2ogI",
+			"token_key_name": "access_token",
+			"token_type": "Bearer"
+			}
+	}
+}
+	

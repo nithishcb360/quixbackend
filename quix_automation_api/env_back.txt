@@ -1,0 +1,58 @@
+DEBUG=False
+SECRET_KEY=django-insecure-ghjkls;sajdh98rewihjk;SKLJ
+ALLOWED_HOSTS=192.168.70.18,10.5.2.119,127.0.0.1
+ALLOWED_CIDR_NETS=192.168.1.0/24
+DATABASE_URL=postgres://user:password@host:port/dbname
+DJANGO_LOG_LEVEL=ERROR
+LOGS_DIR=quix_backend.log
+EMAIL_BACKEND=django.core.mail.backends.smtp.EmailBackend
+EMAIL_HOST=smtp-relay.sendinblue.com
+EMAIL_USE_TLS=False
+EMAIL_PORT=587
+EMAIL_HOST_USER=test@gmail.com
+EMAIL_HOST_PASSWORD=asdf11
+DEFAULT_FROM_EMAIL=test@example.com
+HOST_URL=http://127.0.0.1:9008/
+OTP_VALIDITY_IN_SECONDS=1800
+PASSWORD_RESET_TIMEOUT=1800
+
+# --- Storage Provider Toggle ---
+# Set to "aws" for AWS S3, or "digitalocean" for DigitalOcean Spaces
+STORAGE_PROVIDER=digitalocean
+
+# --- Common Storage Settings (used by both providers) ---
+DJANGO_AWS_ACCESS_KEY_ID=your-access-key
+DJANGO_AWS_SECRET_ACCESS_KEY=your-secret-key
+DJANGO_AWS_STORAGE_BUCKET_NAME=your-bucket-name
+REPORT_EXPIRES_IN_SEC=604800
+
+# --- DigitalOcean Spaces Settings (when STORAGE_PROVIDER=digitalocean) ---
+DJANGO_AWS_S3_REGION_NAME=lon1
+DIGITALOCEAN_SPACES_ENDPOINT=https://lon1.digitaloceanspaces.com
+CLOUDFRONT_URL=https://your-bucket.lon1.cdn.digitaloceanspaces.com
+DJANGO_AWS_S3_CUSTOM_DOMAIN=your-bucket.lon1.cdn.digitaloceanspaces.com
+KARATE_STATIC_ROOT=https://your-bucket.lon1.cdn.digitaloceanspaces.com/static
+
+# --- AWS S3 Settings (when STORAGE_PROVIDER=aws) ---
+# DJANGO_AWS_S3_REGION_NAME=us-east-1
+# CLOUDFRONT_URL=https://d1234abcdef.cloudfront.net
+# DJANGO_AWS_S3_CUSTOM_DOMAIN=d1234abcdef.cloudfront.net
+# KARATE_STATIC_ROOT=https://d1234abcdef.cloudfront.net/static
+
+CONNECT_TO_REMOTE=True
+WORKSPACE_PATH=/root/workspace/
+REMOTE_USERNAME=root
+REMOTE_IP=152.3.4.53
+PEM_FILE_PATH=/home/mallikarjun02/Documents/auto.pem
+TEST_ENV_PATH=src/test/java/data/environmentDetails.json
+RUNNER_NAME=CucumberReportParallelRunner
+SYSTEM_NAME=Quix360
+OTP_TOTP_ISSUER=Quix360
+DISABLE_MFA=True
+REDIS_BACKEND=redis://121.12.321.15:6379
+REDIS_TIMEOUT=None
+CELERY_BROKER_URL=redis://121.12.321.15:6379
+CELERY_RESULT_BACKEND=redis://121.12.321.15:6379
+CELERY_TASK_SERIALIZER=json
+CELERY_RESULT_SERIALIZER=json
+CELERY_TASK_RESULT_EXPIRES=3

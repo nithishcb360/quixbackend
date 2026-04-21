@@ -1,0 +1,76 @@
+from django.urls import path
+
+from . import views
+
+urlpatterns = [
+    path(
+        "projectchoices/",
+        views.ProjectChoiceAPI.as_view(),
+        name="project_choices",
+    ),
+    path(
+        "dashboard/<int:project_id>/",
+        views.DashboardAPIView.as_view(),
+        name="dashboard_view",
+    ),
+    path(
+        "userchoices/",
+        views.UserChoiceAPI.as_view(),
+        name="user_choices",
+    ),
+    path(
+        "tagchoices/<int:project_id>/",
+        views.TagChoiceAPI.as_view(),
+        name="tag_choices",
+    ),
+    path(
+        "envchoices/<int:project_id>/",
+        views.TestCaseEnvChoiceAPI.as_view(),
+        name="testcase_env_choices",
+    ),
+    path(
+        "domainchoices/",
+        views.DomainChoiceAPI.as_view(),
+        name="domain_choices",
+    ),
+    path(
+        "prioritychoices/",
+        views.PriorityChoiceAPI.as_view(),
+        name="priority_choices",
+    ),
+    path(
+        "orgstatuschoices/",
+        views.OrgStatusChoiceAPI.as_view(),
+        name="orgstatus_choices",
+    ),
+    path(
+        "countrychoices/",
+        views.CountryChoiceAPI.as_view(),
+        name="country_choices",
+    ),
+    path(
+        "platformchoices/",
+        views.PlatformChoiceAPI.as_view(),
+        name="platform_choices",
+    ),
+    path(
+        "projectheaderchoices/<int:project_id>/",
+        views.ProjectHeaderChoiceAPI.as_view(),
+        name="project_header_choices",
+    ),
+    path(
+        "envchoices/<int:project_id>/",
+        views.ProjectHeaderChoiceAPI.as_view(),
+        name="project_env_choices",
+    ),
+    path(
+        "designationchoices/",
+        views.DesignationChoiceAPI.as_view(),
+        name="designation_choices",
+    ),
+    path(
+        "tenantgroupchoices/",
+        views.TenantGroupChoiceAPI.as_view(),
+        name="tenantgroup_choices",
+    ),
+]

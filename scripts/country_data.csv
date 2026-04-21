@@ -1,0 +1,251 @@
+id,iso_2,iso_3,country_name,country_code
+1,ad,and,Andorra,20
+2,ae,are,United Arab Emirates,784
+3,af,afg,Afghanistan,4
+4,ag,atg,Antigua and Barbuda,28
+5,ai,aia,Anguilla,660
+6,al,alb,Albania,8
+7,am,arm,Armenia,51
+8,ao,ago,Angola,24
+9,aq,ata,Antarctica,10
+10,ar,arg,Argentina,32
+11,as,asm,American Samoa,16
+12,at,aut,Austria,40
+13,au,aus,Australia,36
+14,aw,abw,Aruba,533
+15,ax,ala,Åland Islands,248
+16,az,aze,Azerbaijan,31
+17,ba,bih,Bosnia and Herzegovina,70
+18,bb,brb,Barbados,52
+19,bd,bgd,Bangladesh,50
+20,be,bel,Belgium,56
+21,bf,bfa,Burkina Faso,854
+22,bg,bgr,Bulgaria,100
+23,bh,bhr,Bahrain,48
+24,bi,bdi,Burundi,108
+25,bj,ben,Benin,204
+26,bl,blm,Saint Barthélemy,652
+27,bm,bmu,Bermuda,60
+28,bn,brn,Brunei Darussalam,96
+29,bo,bol,Bolivia (Plurinational State of),68
+30,bq,bes,"Bonaire, Sint Eustatius and Saba",535
+31,br,bra,Brazil,76
+32,bs,bhs,Bahamas,44
+33,bt,btn,Bhutan,64
+34,bv,bvt,Bouvet Island,74
+35,bw,bwa,Botswana,72
+36,by,blr,Belarus,112
+37,bz,blz,Belize,84
+38,ca,can,Canada,124
+39,cc,cck,Cocos (Keeling) Islands,166
+40,cd,cod,Congo (Democratic Republic of the),180
+41,cf,caf,Central African Republic,140
+42,cg,cog,Congo,178
+43,ch,che,Switzerland,756
+44,ci,civ,Côte d'Ivoire,384
+45,ck,cok,Cook Islands,184
+46,cl,chl,Chile,152
+47,cm,cmr,Cameroon,120
+48,cn,chn,China,156
+49,co,col,Colombia,170
+50,cr,cri,Costa Rica,188
+51,cu,cub,Cuba,192
+52,cv,cpv,Cabo Verde,132
+53,cw,cuw,Curaçao,531
+54,cx,cxr,Christmas Island,162
+55,cy,cyp,Cyprus,196
+56,cz,cze,Czech Republic,203
+57,de,deu,Germany,276
+58,dj,dji,Djibouti,262
+59,dk,dnk,Denmark,208
+60,dm,dma,Dominica,212
+61,do,dom,Dominican Republic,214
+62,dz,dza,Algeria,12
+63,ec,ecu,Ecuador,218
+64,ee,est,Estonia,233
+65,eg,egy,Egypt,818
+66,eh,esh,Western Sahara,732
+67,er,eri,Eritrea,232
+68,es,esp,Spain,724
+69,et,eth,Ethiopia,231
+70,fi,fin,Finland,246
+71,fj,fji,Fiji,242
+72,fk,flk,Falkland Islands (Malvinas),238
+73,fm,fsm,Micronesia (Federated States of),583
+74,fo,fro,Faroe Islands,234
+75,fr,fra,France,250
+76,ga,gab,Gabon,266
+77,gb,gbr,United Kingdom,826
+78,gd,grd,Grenada,308
+79,ge,geo,Georgia,268
+80,gf,guf,French Guiana,254
+81,gg,ggy,Guernsey,831
+82,gh,gha,Ghana,288
+83,gi,gib,Gibraltar,292
+84,gl,grl,Greenland,304
+85,gm,gmb,Gambia,270
+86,gn,gin,Guinea,324
+87,gp,glp,Guadeloupe,312
+88,gq,gnq,Equatorial Guinea,226
+89,gr,grc,Greece,300
+90,gs,sgs,South Georgia and the South Sandwich Islands,239
+91,gt,gtm,Guatemala,320
+92,gu,gum,Guam,316
+93,gw,gnb,Guinea-Bissau,624
+94,gy,guy,Guyana,328
+95,hk,hkg,Hong Kong,344
+96,hm,hmd,Heard Island and McDonald Islands,334
+97,hn,hnd,Honduras,340
+98,hr,hrv,Croatia,191
+99,ht,hti,Haiti,332
+100,hu,hun,Hungary,348
+101,id,idn,Indonesia,360
+102,ie,irl,Ireland,372
+103,il,isr,Israel,376
+104,im,imn,Isle of Man,833
+105,in,ind,India,356
+106,io,iot,British Indian Ocean Territory,86
+107,iq,irq,Iraq,368
+108,ir,irn,Iran (Islamic Republic of),364
+109,is,isl,Iceland,352
+110,it,ita,Italy,380
+111,je,jey,Jersey,832
+112,jm,jam,Jamaica,388
+113,jo,jor,Jordan,400
+114,jp,jpn,Japan,392
+115,ke,ken,Kenya,404
+116,kg,kgz,Kyrgyzstan,417
+117,kh,khm,Cambodia,116
+118,ki,kir,Kiribati,296
+119,km,com,Comoros,174
+120,kn,kna,Saint Kitts and Nevis,659
+121,kp,prk,Korea (Democratic People's Republic of),408
+122,kr,kor,Korea (Republic of),410
+123,kw,kwt,Kuwait,414
+124,ky,cym,Cayman Islands,136
+125,kz,kaz,Kazakhstan,398
+126,la,lao,Lao People's Democratic Republic,418
+127,lb,lbn,Lebanon,422
+128,lc,lca,Saint Lucia,662
+129,li,lie,Liechtenstein,438
+130,lk,lka,Sri Lanka,144
+131,lr,lbr,Liberia,430
+132,ls,lso,Lesotho,426
+133,lt,ltu,Lithuania,440
+134,lu,lux,Luxembourg,442
+135,lv,lva,Latvia,428
+136,ly,lby,Libya,434
+137,ma,mar,Morocco,504
+138,mc,mco,Monaco,492
+139,md,mda,Moldova (Republic of),498
+140,me,mne,Montenegro,499
+141,mf,maf,Saint Martin (French part),663
+142,mg,mdg,Madagascar,450
+143,mh,mhl,Marshall Islands,584
+144,mk,mkd,Macedonia (the former Yugoslav Republic of),807
+145,ml,mli,Mali,466
+146,mm,mmr,Myanmar,104
+147,mn,mng,Mongolia,496
+148,mo,mac,Macao,446
+149,mp,mnp,Northern Mariana Islands,580
+150,mq,mtq,Martinique,474
+151,mr,mrt,Mauritania,478
+152,ms,msr,Montserrat,500
+153,mt,mlt,Malta,470
+154,mu,mus,Mauritius,480
+155,mv,mdv,Maldives,462
+156,mw,mwi,Malawi,454
+157,mx,mex,Mexico,484
+158,my,mys,Malaysia,458
+159,mz,moz,Mozambique,508
+160,na,nam,Namibia,516
+161,nc,ncl,New Caledonia,540
+162,ne,ner,Niger,562
+163,nf,nfk,Norfolk Island,574
+164,ng,nga,Nigeria,566
+165,ni,nic,Nicaragua,558
+166,nl,nld,Netherlands,528
+167,no,nor,Norway,578
+168,np,npl,Nepal,524
+169,nr,nru,Nauru,520
+170,nu,niu,Niue,570
+171,nz,nzl,New Zealand,554
+172,om,omn,Oman,512
+173,pa,pan,Panama,591
+174,pe,per,Peru,604
+175,pf,pyf,French Polynesia,258
+176,pg,png,Papua New Guinea,598
+177,ph,phl,Philippines,608
+178,pk,pak,Pakistan,586
+179,pl,pol,Poland,616
+180,pm,spm,Saint Pierre and Miquelon,666
+181,pn,pcn,Pitcairn,612
+182,pr,pri,Puerto Rico,630
+183,ps,pse,"Palestine, State of",275
+184,pt,prt,Portugal,620
+185,pw,plw,Palau,585
+186,py,pry,Paraguay,600
+187,qa,qat,Qatar,634
+188,re,reu,Réunion,638
+189,ro,rou,Romania,642
+190,rs,srb,Serbia,688
+191,ru,rus,Russian Federation,643
+192,rw,rwa,Rwanda,646
+193,sa,sau,Saudi Arabia,682
+194,sb,slb,Solomon Islands,90
+195,sc,syc,Seychelles,690
+196,sd,sdn,Sudan,729
+197,se,swe,Sweden,752
+198,sg,sgp,Singapore,702
+199,sh,shn,"Saint Helena, Ascension and Tristan da Cunha",654
+200,si,svn,Slovenia,705
+201,sj,sjm,Svalbard and Jan Mayen,744
+202,sk,svk,Slovakia,703
+203,sl,sle,Sierra Leone,694
+204,sm,smr,San Marino,674
+205,sn,sen,Senegal,686
+206,so,som,Somalia,706
+207,sr,sur,Suriname,740
+208,ss,ssd,South Sudan,728
+209,st,stp,Sao Tome and Principe,678
+210,sv,slv,El Salvador,222
+211,sx,sxm,Sint Maarten (Dutch part),534
+212,sy,syr,Syrian Arab Republic,760
+213,sz,swz,Swaziland,748
+214,tc,tca,Turks and Caicos Islands,796
+215,td,tcd,Chad,148
+216,tf,atf,French Southern Territories,260
+217,tg,tgo,Togo,768
+218,th,tha,Thailand,764
+219,tj,tjk,Tajikistan,762
+220,tk,tkl,Tokelau,772
+221,tl,tls,Timor-Leste,626
+222,tm,tkm,Turkmenistan,795
+223,tn,tun,Tunisia,788
+224,to,ton,Tonga,776
+225,tr,tur,Turkey,792
+226,tt,tto,Trinidad and Tobago,780
+227,tv,tuv,Tuvalu,798
+228,tw,twn,Taiwan,158
+229,tz,tza,"Tanzania, United Republic of",834
+230,ua,ukr,Ukraine,804
+231,ug,uga,Uganda,800
+232,um,umi,United States Minor Outlying Islands,581
+233,us,usa,United States of America,840
+234,uy,ury,Uruguay,858
+235,uz,uzb,Uzbekistan,860
+236,va,vat,Holy See,336
+237,vc,vct,Saint Vincent and the Grenadines,670
+238,ve,ven,Venezuela (Bolivarian Republic of),862
+239,vg,vgb,Virgin Islands (British),92
+240,vi,vir,Virgin Islands (U.S.),850
+241,vn,vnm,Viet Nam,704
+242,vu,vut,Vanuatu,548
+243,wf,wlf,Wallis and Futuna,876
+244,ws,wsm,Samoa,882
+245,xk,ksv,Republic of Kosovo,
+246,ye,yem,Yemen,887
+247,yt,myt,Mayotte,175
+248,za,zaf,South Africa,710
+249,zm,zmb,Zambia,894
+250,zw,zwe,Zimbabwe,716

@@ -1,0 +1,12 @@
+#initial scripts
+python manage.py runscript import_country
+python manage.py runscript platform_choices
+python manage.py runscript domain_choices
+python manage.py runscript designation_choices
+python manage.py runscript priority_choices
+python manage.py runscript status_choices
+
+python manage.py runscript create_superuser
+
+#on demand
+python manage.py runscript update_permissions

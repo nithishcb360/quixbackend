@@ -1,0 +1,136 @@
+[2025-03-03 00:21:41,507: WARNING/MainProcess] /home/mallikarjun02/Desktop/work/env-quix/lib/python3.10/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-03-03 00:21:41,691: INFO/MainProcess] Connected to redis://192.168.70.12:6379//
+[2025-03-03 00:21:41,692: WARNING/MainProcess] /home/mallikarjun02/Desktop/work/env-quix/lib/python3.10/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-03-03 00:21:41,695: INFO/MainProcess] mingle: searching for neighbors
+[2025-03-03 00:21:42,714: INFO/MainProcess] mingle: all alone
+[2025-03-03 00:21:42,733: INFO/MainProcess] celery@clbwdsk02 ready.
+[2025-03-03 00:21:42,836: ERROR/MainProcess] Received unregistered task of type 'workeffort.tasks.process_attendance_task'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[["cognista-technologies", 4, {"__type__": "date", "__value__": "2024-07-16"}, {"__type__": "date", "__value__": "2024-07-20"}], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (201b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'workeffort.tasks.process_attendance_task', 'id': 'e90e80fa-369e-40ed-8aeb-ad46f6e72093', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': 'e90e80fa-369e-40ed-8aeb-ad46f6e72093', 'parent_id': None, 'argsrepr': "['cognista-technologies', 4, datetime.date(2024, 7, 16), datetime.date(2024, 7, 20)]", 'kwargsrepr': '{}', 'origin': 'gen344326@clbwdsk02', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/home/mallikarjun02/Desktop/work/env-quix/lib/python3.10/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+KeyError: 'workeffort.tasks.process_attendance_task'
+[2025-03-03 00:21:56,884: WARNING/MainProcess] /home/mallikarjun02/Desktop/work/env-quix/lib/python3.10/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-03-03 00:21:56,903: INFO/MainProcess] Connected to redis://192.168.70.12:6379//
+[2025-03-03 00:21:56,904: WARNING/MainProcess] /home/mallikarjun02/Desktop/work/env-quix/lib/python3.10/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-03-03 00:21:56,908: INFO/MainProcess] mingle: searching for neighbors
+[2025-03-03 00:21:57,924: INFO/MainProcess] mingle: all alone
+[2025-03-03 00:21:57,948: INFO/MainProcess] celery@clbwdsk02 ready.
+[2025-03-03 02:14:32,923: WARNING/MainProcess] /home/mallikarjun02/Desktop/work/env-quix/lib/python3.10/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-03-03 02:14:32,940: INFO/MainProcess] Connected to redis://192.168.70.12:6379//
+[2025-03-03 02:14:32,941: WARNING/MainProcess] /home/mallikarjun02/Desktop/work/env-quix/lib/python3.10/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-03-03 02:14:32,946: INFO/MainProcess] mingle: searching for neighbors
+[2025-03-03 02:14:33,963: INFO/MainProcess] mingle: all alone
+[2025-03-03 02:14:33,989: INFO/MainProcess] celery@clbwdsk02 ready.
+[2025-03-03 02:16:18,359: WARNING/MainProcess] /home/mallikarjun02/Desktop/work/env-quix/lib/python3.10/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-03-03 02:16:18,375: INFO/MainProcess] Connected to redis://192.168.70.12:6379//
+[2025-03-03 02:16:18,376: WARNING/MainProcess] /home/mallikarjun02/Desktop/work/env-quix/lib/python3.10/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-03-03 02:16:18,380: INFO/MainProcess] mingle: searching for neighbors
+[2025-03-03 02:16:19,397: INFO/MainProcess] mingle: all alone
+[2025-03-03 02:16:19,421: INFO/MainProcess] celery@clbwdsk02 ready.
+[2025-03-03 02:16:59,105: INFO/MainProcess] Task standard.tasks.execute_karate_tests[01fda33a-2379-4955-9df5-799be801c3bb] received
+[2025-03-03 02:16:59,108: WARNING/ForkPoolWorker-7] 42
+[2025-03-03 02:16:59,108: WARNING/ForkPoolWorker-7]  
+[2025-03-03 02:16:59,108: WARNING/ForkPoolWorker-7] []
+[2025-03-03 02:16:59,109: WARNING/ForkPoolWorker-7]  
+[2025-03-03 02:16:59,109: WARNING/ForkPoolWorker-7] True
+[2025-03-03 02:16:59,109: WARNING/ForkPoolWorker-7]  
+[2025-03-03 02:16:59,109: WARNING/ForkPoolWorker-7] arguments
+[2025-03-03 02:16:59,178: INFO/ForkPoolWorker-7] Connected (version 2.0, client OpenSSH_9.6p1)
+[2025-03-03 02:16:59,924: INFO/ForkPoolWorker-7] Authentication (publickey) successful!
+[2025-03-03 02:17:00,740: INFO/ForkPoolWorker-7] [chan 0] Opened sftp connection (server version 3)
+[2025-03-03 02:17:00,757: INFO/ForkPoolWorker-7] [chan 1] Opened sftp connection (server version 3)
+[2025-03-03 02:17:00,757: WARNING/ForkPoolWorker-7] Connected to root@157.245.107.72
+[2025-03-03 02:17:00,776: WARNING/ForkPoolWorker-7] Copied /home/mallikarjun02/Desktop/work/quix_automation_api/AutomationFiles/src/test/java/runners/CucumberReportParallelRunner.java to /root/saas_workspace/Cloudberry360-Feature-test/src/test/java/runners/CucumberReportParallelRunner.java.
+[2025-03-03 02:17:00,796: WARNING/ForkPoolWorker-7] cd /root/saas_workspace/Cloudberry360-Feature-test && /opt/apache-maven/bin/mvn clean
+[2025-03-03 02:17:00,796: WARNING/ForkPoolWorker-7]  
+[2025-03-03 02:17:00,796: WARNING/ForkPoolWorker-7] full_command
+[2025-03-03 02:17:05,094: WARNING/ForkPoolWorker-7] cd /root/saas_workspace/Cloudberry360-Feature-test && /opt/apache-maven/bin/mvn test -Dtest=CucumberReportParallelRunner -Dkarate.env=sand-box-3 -Dkarate.options='--tags @all'
+[2025-03-03 02:17:05,094: WARNING/ForkPoolWorker-7]  
+[2025-03-03 02:17:05,094: WARNING/ForkPoolWorker-7] full_command
+[2025-03-03 02:58:26,176: INFO/MainProcess] Task standard.tasks.execute_karate_tests[f2333a01-04f1-4aca-8b85-171678ad89a0] received
+[2025-03-03 02:58:26,181: WARNING/ForkPoolWorker-1] 43
+[2025-03-03 02:58:26,182: WARNING/ForkPoolWorker-1]  
+[2025-03-03 02:58:26,182: WARNING/ForkPoolWorker-1] []
+[2025-03-03 02:58:26,182: WARNING/ForkPoolWorker-1]  
+[2025-03-03 02:58:26,182: WARNING/ForkPoolWorker-1] True
+[2025-03-03 02:58:26,183: WARNING/ForkPoolWorker-1]  
+[2025-03-03 02:58:26,183: WARNING/ForkPoolWorker-1] arguments
+[2025-03-03 02:58:26,218: INFO/ForkPoolWorker-1] Connected (version 2.0, client OpenSSH_9.6p1)
+[2025-03-03 02:58:26,858: INFO/ForkPoolWorker-1] Authentication (publickey) successful!
+[2025-03-03 02:58:27,328: INFO/ForkPoolWorker-1] [chan 0] Opened sftp connection (server version 3)
+[2025-03-03 02:58:27,345: INFO/ForkPoolWorker-1] [chan 1] Opened sftp connection (server version 3)
+[2025-03-03 02:58:27,345: WARNING/ForkPoolWorker-1] Connected to root@157.245.107.72
+[2025-03-03 02:58:27,365: WARNING/ForkPoolWorker-1] Copied /home/mallikarjun02/Desktop/work/quix_automation_api/AutomationFiles/src/test/java/runners/CucumberReportParallelRunner.java to /root/saas_workspace/Cloudberry360-Feature-test/src/test/java/runners/CucumberReportParallelRunner.java.
+[2025-03-03 02:58:27,366: WARNING/ForkPoolWorker-1] cd /root/saas_workspace/Cloudberry360-Feature-test && /opt/apache-maven/bin/mvn clean
+[2025-03-03 02:58:27,366: WARNING/ForkPoolWorker-1]  
+[2025-03-03 02:58:27,366: WARNING/ForkPoolWorker-1] full_command
+[2025-03-03 02:58:30,381: WARNING/ForkPoolWorker-1] cd /root/saas_workspace/Cloudberry360-Feature-test && /opt/apache-maven/bin/mvn test -Dtest=CucumberReportParallelRunner -Dkarate.env=sand-box-3 -Dkarate.options='--tags @all'
+[2025-03-03 02:58:30,381: WARNING/ForkPoolWorker-1]  
+[2025-03-03 02:58:30,381: WARNING/ForkPoolWorker-1] full_command
+[2025-03-03 02:58:39,807: INFO/ForkPoolWorker-1] [chan 1] sftp session closed.
+[2025-03-03 02:58:39,808: WARNING/ForkPoolWorker-1] SFTP session closed.
+[2025-03-03 02:58:39,807: INFO/ForkPoolWorker-7] [chan 1] sftp session closed.
+[2025-03-03 02:58:39,808: WARNING/ForkPoolWorker-1] SSH connection closed.
+[2025-03-03 02:58:39,808: INFO/ForkPoolWorker-1] [chan 0] sftp session closed.
+[2025-03-03 02:58:39,808: WARNING/ForkPoolWorker-1] SCP session closed.
+[2025-03-03 02:58:39,808: WARNING/ForkPoolWorker-7] SFTP session closed.
+[2025-03-03 02:58:39,809: WARNING/ForkPoolWorker-7] SSH connection closed.
+[2025-03-03 02:58:39,809: INFO/ForkPoolWorker-7] [chan 0] sftp session closed.
+[2025-03-03 02:58:39,809: WARNING/ForkPoolWorker-7] SCP session closed.

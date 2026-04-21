@@ -1,0 +1,35 @@
+name: Deploy to DigitalOcean Kubernetes
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v2
+      
+    - name: Set dynamic image tag
+      run: echo "IMAGE_TAG=quix360_saas_api_$(date +'%Y%m%d%H%M%S')" >> $GITHUB_ENV
+      
+    - name: Install doctl
+      run: sudo snap install doctl
+      
+    - name: Authenticate with DigitalOcean
+      run: doctl auth init --access-token "${{ secrets.DIGITALOCEAN_ACCESS_TOKEN }}" 
+      
+    - name: Log in to DigitalOcean Container Registry
+      run: echo "${{ secrets.DIGITALOCEAN_ACCESS_TOKEN }}" | docker login registry.digitalocean.com -u doctl --password-stdin
+      
+    - name: Build Docker image
+      run: docker build -t registry.digitalocean.com/quix360-saas-api-repo/quix360-saas-api:${{ env.IMAGE_TAG }} .
+
+    - name: Push Docker image to registry
+      run: docker push registry.digitalocean.com/quix360-saas-api-repo/quix360-saas-api:${{ env.IMAGE_TAG }}
+
+    - name: Output Image Tag
+      run: echo "Pushed Image:registry.digitalocean.com/quix360-saas-api-repo/quix360-saas-api:${{ env.IMAGE_TAG }}"
